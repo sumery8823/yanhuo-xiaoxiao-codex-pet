@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "file": "output/yanhuo-xiaoxiao/spritesheet.webp",
+  "format": "WEBP",
+  "mode": "RGBA",
+  "spriteVersionNumber": 2,
+  "columns": 8,
+  "rows": 11,
+  "cellWidth": 192,
+  "cellHeight": 208,
+  "width": 1536,
+  "height": 2288,
+  "transparentRgbResiduePixels": 0,
+  "errors": [],
+  "warnings": [],
+  "sha256": "708300AF505AE8419832D88998E991027EFE9AB8AC7C7AF5F14C75D1E8C955A7"
+}

@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "petId": "yanhuo-xiaoxiao",
+  "displayName": "烟火宵宵",
+  "spriteVersionNumber": 2,
+  "package": "output/yanhuo-xiaoxiao",
+  "atlasSha256": "708300AF505AE8419832D88998E991027EFE9AB8AC7C7AF5F14C75D1E8C955A7",
+  "qa": {
+    "deterministicValidation": "pass",
+    "chromaDespill": "pass",
+    "blindDirectionConsensus": "pass",
+    "directionSemantics": "pass",
+    "finalVisualQa": "pass",
+    "repairRows": []
+  }
+}
