@@ -21,7 +21,7 @@
   <tr>
     <td width="33%" align="center"><img src="./assets/readme/animations/idle.gif" width="192" alt="撑下巴待机"><br><b>撑下巴待机</b><br><sub><code>idle</code></sub></td>
     <td width="33%" align="center"><img src="./assets/readme/animations/running.gif" width="192" alt="点燃烟花工作中"><br><b>点烟花</b><br><sub><code>running</code> · 工作中</sub></td>
-    <td width="33%" align="center"><img src="./assets/readme/animations/jumping.gif" width="192" alt="兴奋起跳"><br><b>兴奋起跳</b><br><sub><code>jumping</code></sub></td>
+    <td width="33%" align="center"><img src="./assets/readme/animations/jumping.gif" width="192" alt="站立握拳欢呼"><br><b>握拳欢呼</b><br><sub><code>jumping</code></sub></td>
   </tr>
 </table>
 
@@ -40,8 +40,8 @@
   </tr>
   <tr>
     <td align="center"><img src="./assets/readme/animations/waving.gif" width="150" alt="挥手"><br><b>挥手招呼</b><br><sub><code>waving</code></sub></td>
-    <td align="center"><img src="./assets/readme/animations/jumping.gif" width="150" alt="兴奋起跳"><br><b>兴奋起跳</b><br><sub><code>jumping</code></sub></td>
-    <td align="center"><img src="./assets/readme/animations/failed.gif" width="150" alt="失败"><br><b>烟花熄火</b><br><sub><code>failed</code></sub></td>
+    <td align="center"><img src="./assets/readme/animations/jumping.gif" width="150" alt="站立握拳欢呼"><br><b>握拳欢呼</b><br><sub><code>jumping</code></sub></td>
+    <td align="center"><img src="./assets/readme/animations/failed.gif" width="150" alt="低头叹气"><br><b>低头叹气</b><br><sub><code>failed</code></sub></td>
   </tr>
   <tr>
     <td align="center"><img src="./assets/readme/animations/waiting.gif" width="150" alt="等待确认"><br><b>等待确认</b><br><sub><code>waiting</code></sub></td>
@@ -59,6 +59,8 @@
 
 ## 快速安装
 
+> v1.1.0 · 2026-10-02：`jumping` 改为站立握拳欢呼，重画 `failed` 与 `running`，修正待机收环，重新导出九组透明 GIF。完整变更见 [CHANGELOG.md](./CHANGELOG.md)。
+
 ### Agent 安装（推荐）
 
 把下面这段话复制给能访问网络和本地文件的 Agent：
@@ -66,7 +68,7 @@
 ```text
 请帮我安装 GitHub 仓库 https://github.com/sumery8823/yanhuo-xiaoxiao-codex-pet 的 Codex 原生 v2 桌宠“烟火宵宵”。
 
-1. 从 Release 下载并解压 yanhuo-xiaoxiao-codex-pet-v1.0.0.zip。
+1. 从 v1.1.0 Release 下载并解压 yanhuo-xiaoxiao-codex-pet-v1.1.0.zip。
 2. 创建安装目录：
    - macOS/Linux：~/.codex/pets/yanhuo-xiaoxiao/
    - Windows：%USERPROFILE%\.codex\pets\yanhuo-xiaoxiao\
@@ -78,7 +80,7 @@
 
 ### 从 Release 安装
 
-下载 [v1.0.0 安装包](https://github.com/sumery8823/yanhuo-xiaoxiao-codex-pet/releases/download/v1.0.0/yanhuo-xiaoxiao-codex-pet-v1.0.0.zip)，解压后会得到：
+下载 [v1.1.0 安装包](https://github.com/sumery8823/yanhuo-xiaoxiao-codex-pet/releases/download/v1.1.0/yanhuo-xiaoxiao-codex-pet-v1.1.0.zip)，解压后会得到：
 
 ```text
 yanhuo-xiaoxiao-codex-pet/
@@ -124,8 +126,8 @@ Windows 用户请把最后一条复制命令换为相应的 `Copy-Item`。
 | `running-right` | 向右奔跑 | 桌宠移动 |
 | `running-left` | 向左奔跑 | 桌宠移动 |
 | `waving` | 抬手招呼 | 启动或互动 |
-| `jumping` | 兴奋起跳 | 完成或成功反馈 |
-| `failed` | 沮丧、烟花熄火 | 失败或受阻 |
+| `jumping` | 站立握拳欢呼 | 完成或成功反馈 |
+| `failed` | 低头叹气、摸脸后恢复 | 失败或受阻 |
 | `waiting` | 守着未点燃烟花 | 等待输入或审批 |
 | `running` | 专注点燃引线 | Codex 正在工作 |
 | `review` | 撑下巴仔细查看 | 结果已就绪 |
@@ -146,8 +148,8 @@ Windows 用户请把最后一条复制命令换为相应的 `Copy-Item`。
 - Codex 原生桌宠格式：v2
 - 图集：透明 RGBA WebP，`1536 × 2288`
 - 网格：`8 × 11`，单格 `192 × 208`
-- SHA-256：`708300AF505AE8419832D88998E991027EFE9AB8AC7C7AF5F14C75D1E8C955A7`
-- 已通过透明边缘、动作帧、16 向视线、连续性和安装后复验
+- SHA-256：`21ae42a08ab5e6f17e3d5be667c5c02556fb81204955834e4b59cd67d5eb24ce`
+- 本次修订通过 v2 网格、帧数、单元格边界、GIF 帧数与可见像素保留检查；16 向视线保持原图像素，沿用此前方向盲测。
 
 ## 项目结构
 
@@ -164,9 +166,9 @@ yanhuo-xiaoxiao-codex-pet/
 ## 已知限制
 
 - `running` 是 Codex 的“正在处理”状态名，在这里显示为点燃烟花，并不是奔跑。
-- `jumping` 同时承担任务完成时的兴奋反馈。
+- `jumping` 槽位现在显示站立握拳欢呼，保留原来的 5 帧接口。
 - 16 向视线是否实际跟随鼠标由 Codex 运行器决定。
-- AI 生成画面可能保留轻微的逐帧造型差异；本包已在实际桌宠尺寸下完成人工视觉复核。
+- AI 生成画面可能保留轻微的逐帧造型差异；本次已在正常尺寸帧条中进行模型视觉检查。
 
 ## 版权与声明
 
@@ -175,4 +177,3 @@ yanhuo-xiaoxiao-codex-pet/
 “宵宫”及《原神》相关角色设计、名称和知识产权属于米哈游及其相关权利人。本项目不主张对这些权利的所有权，也未获得商业授权。桌宠图像由 OpenAI 图像生成能力辅助创作，使用宵宫的烟花主题、暖色祭典气质和发型服饰印象作为灵感，没有直接打包官方游戏资源或官方表情包原图。
 
 本仓库仅供个人学习、非商业展示与技术研究。请勿出售、商业授权、用于广告，或以任何方式暗示官方关联。完整说明见 [NOTICE.md](./NOTICE.md) 与 [ASSET-USAGE.md](./ASSET-USAGE.md)。
-

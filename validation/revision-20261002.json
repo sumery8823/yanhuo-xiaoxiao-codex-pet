@@ -1,0 +1,349 @@
+{
+  "changedRows": [
+    0,
+    4,
+    5,
+    7
+  ],
+  "preservedRows": [
+    1,
+    2,
+    3,
+    6,
+    8,
+    9,
+    10
+  ],
+  "frames": [
+    {
+      "row": 4,
+      "frame": 0,
+      "bbox": [
+        34,
+        13,
+        124,
+        190
+      ],
+      "sharedScale": 0.3885480572597137,
+      "sourceBounds": {
+        "left": 124,
+        "top": 13,
+        "width": 318,
+        "height": 488
+      }
+    },
+    {
+      "row": 4,
+      "frame": 1,
+      "bbox": [
+        34,
+        13,
+        124,
+        190
+      ],
+      "sharedScale": 0.3885480572597137,
+      "sourceBounds": {
+        "left": 121,
+        "top": 12,
+        "width": 320,
+        "height": 489
+      }
+    },
+    {
+      "row": 4,
+      "frame": 2,
+      "bbox": [
+        35,
+        13,
+        123,
+        190
+      ],
+      "sharedScale": 0.3885480572597137,
+      "sourceBounds": {
+        "left": 123,
+        "top": 12,
+        "width": 316,
+        "height": 489
+      }
+    },
+    {
+      "row": 4,
+      "frame": 3,
+      "bbox": [
+        35,
+        13,
+        123,
+        190
+      ],
+      "sharedScale": 0.3885480572597137,
+      "sourceBounds": {
+        "left": 123,
+        "top": 13,
+        "width": 316,
+        "height": 488
+      }
+    },
+    {
+      "row": 4,
+      "frame": 4,
+      "bbox": [
+        35,
+        13,
+        123,
+        190
+      ],
+      "sharedScale": 0.3885480572597137,
+      "sourceBounds": {
+        "left": 124,
+        "top": 13,
+        "width": 317,
+        "height": 488
+      }
+    },
+    {
+      "row": 5,
+      "frame": 0,
+      "bbox": [
+        39,
+        16,
+        115,
+        187
+      ],
+      "sharedScale": 0.38461538461538464,
+      "sourceBounds": {
+        "left": 70,
+        "top": 10,
+        "width": 300,
+        "height": 486
+      }
+    },
+    {
+      "row": 5,
+      "frame": 1,
+      "bbox": [
+        40,
+        15,
+        113,
+        188
+      ],
+      "sharedScale": 0.38461538461538464,
+      "sourceBounds": {
+        "left": 60,
+        "top": 9,
+        "width": 293,
+        "height": 488
+      }
+    },
+    {
+      "row": 5,
+      "frame": 2,
+      "bbox": [
+        40,
+        16,
+        113,
+        187
+      ],
+      "sharedScale": 0.38461538461538464,
+      "sourceBounds": {
+        "left": 58,
+        "top": 8,
+        "width": 293,
+        "height": 487
+      }
+    },
+    {
+      "row": 5,
+      "frame": 3,
+      "bbox": [
+        40,
+        16,
+        113,
+        187
+      ],
+      "sharedScale": 0.38461538461538464,
+      "sourceBounds": {
+        "left": 50,
+        "top": 9,
+        "width": 293,
+        "height": 486
+      }
+    },
+    {
+      "row": 5,
+      "frame": 4,
+      "bbox": [
+        39,
+        13,
+        114,
+        190
+      ],
+      "sharedScale": 0.38461538461538464,
+      "sourceBounds": {
+        "left": 66,
+        "top": 8,
+        "width": 297,
+        "height": 494
+      }
+    },
+    {
+      "row": 5,
+      "frame": 5,
+      "bbox": [
+        39,
+        13,
+        115,
+        190
+      ],
+      "sharedScale": 0.38461538461538464,
+      "sourceBounds": {
+        "left": 60,
+        "top": 8,
+        "width": 298,
+        "height": 493
+      }
+    },
+    {
+      "row": 5,
+      "frame": 6,
+      "bbox": [
+        39,
+        13,
+        114,
+        190
+      ],
+      "sharedScale": 0.38461538461538464,
+      "sourceBounds": {
+        "left": 56,
+        "top": 9,
+        "width": 297,
+        "height": 493
+      }
+    },
+    {
+      "row": 5,
+      "frame": 7,
+      "bbox": [
+        39,
+        13,
+        115,
+        190
+      ],
+      "sharedScale": 0.38461538461538464,
+      "sourceBounds": {
+        "left": 51,
+        "top": 8,
+        "width": 298,
+        "height": 493
+      }
+    },
+    {
+      "row": 7,
+      "frame": 0,
+      "bbox": [
+        24,
+        14,
+        144,
+        189
+      ],
+      "sharedScale": 0.4148471615720524,
+      "sourceBounds": {
+        "left": 130,
+        "top": 24,
+        "width": 348,
+        "height": 456
+      }
+    },
+    {
+      "row": 7,
+      "frame": 1,
+      "bbox": [
+        23,
+        14,
+        146,
+        189
+      ],
+      "sharedScale": 0.4148471615720524,
+      "sourceBounds": {
+        "left": 113,
+        "top": 24,
+        "width": 351,
+        "height": 456
+      }
+    },
+    {
+      "row": 7,
+      "frame": 2,
+      "bbox": [
+        25,
+        14,
+        143,
+        189
+      ],
+      "sharedScale": 0.4148471615720524,
+      "sourceBounds": {
+        "left": 101,
+        "top": 24,
+        "width": 345,
+        "height": 456
+      }
+    },
+    {
+      "row": 7,
+      "frame": 3,
+      "bbox": [
+        23,
+        13,
+        146,
+        190
+      ],
+      "sharedScale": 0.4148471615720524,
+      "sourceBounds": {
+        "left": 126,
+        "top": 5,
+        "width": 352,
+        "height": 458
+      }
+    },
+    {
+      "row": 7,
+      "frame": 4,
+      "bbox": [
+        23,
+        13,
+        146,
+        190
+      ],
+      "sharedScale": 0.4148471615720524,
+      "sourceBounds": {
+        "left": 114,
+        "top": 7,
+        "width": 353,
+        "height": 457
+      }
+    },
+    {
+      "row": 7,
+      "frame": 5,
+      "bbox": [
+        24,
+        13,
+        145,
+        190
+      ],
+      "sharedScale": 0.4148471615720524,
+      "sourceBounds": {
+        "left": 99,
+        "top": 5,
+        "width": 350,
+        "height": 458
+      }
+    }
+  ],
+  "errors": [],
+  "notes": [
+    "Idle final frame reuses the opening pose for a stable loop.",
+    "Only hidden RGB in fully transparent pixels may differ in preserved rows."
+  ],
+  "ok": true,
+  "sha256": "21ae42a08ab5e6f17e3d5be667c5c02556fb81204955834e4b59cd67d5eb24ce"
+}

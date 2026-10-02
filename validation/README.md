@@ -7,5 +7,6 @@
 - `visual-qa.json`：九组动作和 16 向视线的最终视觉检查；
 - `run-summary.json`：构建和安装复验摘要。
 
-发布图集 SHA-256：`708300AF505AE8419832D88998E991027EFE9AB8AC7C7AF5F14C75D1E8C955A7`。
+v1.1.0 图集 SHA-256：`21ae42a08ab5e6f17e3d5be667c5c02556fb81204955834e4b59cd67d5eb24ce`。
 
+2026-10-02：`revision-20261002.json` 与 `contract-20261002.json` 记录本次改动。此前方向盲测仍有效，因为 row9/10 的可见像素和透明通道完全保留；`visual-qa.json` 为首版历史审阅，不能视作对本次新画帧的独立审阅。
